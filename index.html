@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#1f2533">
+<title>블록 탐정 - 사라진 0.8 BTC를 쫓아라</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="world"></div>
+
+  <div class="hud" id="hudL" style="left:28px;top:24px"><div class="chip pt" id="place">사이버수사대 본부</div><div class="chip" id="clues"></div></div>
+  <div class="hud" id="hudR" style="right:28px;top:24px">
+    <button class="ibtn" id="bBoard" aria-label="수사 보드"><img src="assets/ui_c1r0.webp" alt=""></button>
+    <button class="ibtn" id="bSnd" aria-label="소리"><img src="assets/ui_c0r1.webp" alt=""></button>
+    <button class="ibtn" id="bSet" aria-label="설정"><img src="assets/ui_c1r1.webp" alt=""></button>
+  </div>
+  <div class="mission" id="mission"></div>
+  <div id="joy" aria-hidden="true"><i></i></div>
+  <button id="act" class="idle" aria-label="조사"><img src="assets/ui_c0r0.webp" alt=""><span id="actT">조사</span></button>
+
+  <div id="dlg" role="dialog" aria-live="polite"><div class="face"><img id="dFace" alt=""></div><div class="txt"><span class="nm" id="dName"></span><p id="dText"></p><div class="chs" id="dChs"></div><span class="nx" id="dNx">다음 ▸</span></div></div>
+
+  <div id="dim"></div>
+  <div id="panel" role="dialog"><div class="ph"><img id="pIcon" alt=""><h2 id="pTitle"></h2><span class="wk" id="pWk"></span><button class="x" id="pX" aria-label="닫기">×</button></div><div class="pb" id="pBody"></div><div class="hintbar" id="pHint"><img alt="" src="assets/face_mentor_c0r0.webp"><span></span></div></div>
+
+  <div id="toast"></div>
+
+  <div class="scr" id="title">
+    <img class="cv" src="assets/keyart_title.webp" alt="">
+    <div class="tcard"><div class="k">사이버수사대 신입 수사관의 첫 사건</div><h1>블록 탐정<br>사라진 0.8 BTC를 쫓아라</h1>
+      <div class="meta"><span>약 9분</span><span>사건 기록 6개</span><span>강좌 6주 연계</span></div></div>
+    <button class="btn go" id="bStart">수사 시작</button>
+    <div class="foot">등장하는 인물·주소·거래는 모두 가상 · K-MOOC 「가상자산 추적과 분석」 내용 기반</div>
+  </div>
+  <div class="scr" id="cut"><img class="cv" id="cutImg" alt=""><div class="cap"><span class="k" id="cutK"></span><p id="cutT"></p><span class="nx">다음 ▸</span></div></div>
+  <div class="scr" id="end"></div>
+  <div id="fade"></div>
+</div>
+<div id="rot"><div class="ph"></div>가로 화면으로 돌려 주세요</div>
+<script src="game.js"></script>
+</body>
+</html>
